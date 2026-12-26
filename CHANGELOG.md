@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
-- `quickjs-jit-stdlib`: `crypto` now uses `rsa` 0.10.0 instead of 0.10.0-rc.19, which is affected by RUSTSEC-2023-0071 / CVE-2023-49092 (Marvin attack) #[45](https://github.com/longbridge/quickjs-jit/issues/45)
+- `quickjs-jit-stdlib`: `crypto` now uses `rsa` 0.10.0 instead of 0.10.0-rc.19, which is affected by RUSTSEC-2023-0071 / CVE-2023-49092 (Marvin attack) (#46).
 ### Performance
 
 - New `young-gc` feature, off by default: cyclic garbage that dies young is collected by walking
