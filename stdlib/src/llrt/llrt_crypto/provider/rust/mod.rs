@@ -1,5 +1,5 @@
 // Vendored from LLRT d9fd873e793c (modules/llrt_crypto/src/provider/rust/mod.rs); module paths and
-// feature names adapted by scripts/import-stdlib.py.
+// feature names adapted by scripts/import-stdlib.py, with local patches.
 // Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
 // SPDX-License-Identifier: Apache-2.0
 
